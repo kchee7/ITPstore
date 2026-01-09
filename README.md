@@ -1,4 +1,6 @@
 # ITPstore
+
+This overview introduces a multi-part project focused on building a store application using MVC architecture, polymorphism, inheritance, and maps, culminating in a customer cart system and a main store menu that extends earlier assignments and prepares you for Test 3.
 package controller;
 
 import controller.setup.StoreFactory;
